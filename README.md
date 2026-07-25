@@ -55,9 +55,3 @@ The dataset used in this project includes:
 - Creating clean, informative, and dynamic reports.
 - Applying data transformation and DAX techniques effectively.
 
-## 🚀 How to Run the Project
-
-1. Open **Power BI Desktop**.
-2. Import the `.pbix` file or the raw CSV dataset.
-3. Use the Power Query Editor to clean and prepare the data.
-4. Explore the dashboards and reports.
